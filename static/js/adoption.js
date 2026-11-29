@@ -36,7 +36,7 @@
   var stats = {
     cards: String(cards.length),
     models: String(Object.keys(models).length),
-    citations: (cites >= 20 ? Math.floor(cites / 10) * 10 : cites) + '+',
+    citations: cites + '+',
     papers: String(D.papers.length),
     frameworks: String(D.frameworks.length),
     updated: fmtDate(D.updated)
