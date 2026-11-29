@@ -146,6 +146,7 @@ def hf_model_cards(seen):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--report', help='write a Markdown report (used as the pull-request body)')
+    ap.add_argument('--candidates-json', help='also write the new citing papers as JSON (for an automatic reviewer)')
     ap.add_argument('--skip-hf', action='store_true', help='skip the Hugging Face model-card scan')
     args = ap.parse_args()
 
@@ -188,6 +189,7 @@ def main():
         report += ['Add a paper to `papers` in `static/js/adoption-data.js` only if it runs experiments on VLMBias data '
                    '(copy its ready-made line; use "arXiv" as the venue for preprints and check the venue on the paper itself).',
                    'A high mention count with an evaluation snippet is a good sign; a single mention is usually just a citation.', '']
+    cand = []
     for c in fresh:
         p = c['citingPaper']
         ax = (p.get('externalIds') or {}).get('ArXiv')
@@ -205,6 +207,8 @@ def main():
             report.append(f'  > {snip[:400]}')
         elif ctx:
             report.append(f'  > {ctx}')
+        cand.append({'title': p.get('title'), 'url': url, 'date': p.get('publicationDate') or '', 'venue': p.get('venue') or '',
+                     'mentions': n, 'snippet': (snip or ctx or '')[:600], 'tracked': url in tracked_urls})
         reviewed['semantic_scholar_paper_ids'].append(p['paperId'])
     report.append('')
 
@@ -235,6 +239,8 @@ def main():
     out = '\n'.join([f'# VLMBias adoption update, {today}', ''] + report)
     if args.report:
         open(args.report, 'w', encoding='utf-8').write(out)
+    if args.candidates_json:
+        json.dump(cand, open(args.candidates_json, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print(out)
 
 
