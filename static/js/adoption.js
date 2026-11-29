@@ -31,7 +31,7 @@
   var cards = D.model_cards.slice().sort(byDateAsc);
   var models = {};
   cards.forEach(function (c) { c.scores.forEach(function (s) { models[s.model] = true; }); });
-  var cites = Math.max(D.citations.semantic_scholar || 0, D.citations.openalex || 0);
+  var cites = Math.max(D.citations.semantic_scholar || 0, D.citations.openalex || 0, D.citations.google_scholar || 0);
 
   var stats = {
     cards: String(cards.length),
