@@ -4,16 +4,17 @@
 // Each model card lists the VLMBias scores exactly as printed in that card's own table;
 // the same model can differ across cards because each lab runs its own evaluation.
 window.VLMBIAS_ADOPTION = {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "citations": {
     "semantic_scholar": 86,
-    "openalex": 128,
+    "openalex": 132,
     "google_scholar": 129,
     "semantic_scholar_url": "https://www.semanticscholar.org/arxiv/2505.23941",
     "openalex_url": "https://openalex.org/W4414855608",
     "google_scholar_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5001679626332182405,13904286614711441591,17830295177230141028"
   },
   "log": [
+    {"date": "2026-12-03", "text": "Citations: OpenAlex 128 → 132."},
     {"date": "2026-12-01", "text": "Citations: OpenAlex 126 → 128."},
     {"date": "2026-11-28", "text": "Citations: Semantic Scholar 79 → 86, OpenAlex 82 → 126, Google Scholar 129 (entered by hand). Added papers: ResVision and BaseRSI."},
     {"date": "2026-11-09", "text": "Started the tracker: 4 model cards (Gemini 3 Pro, Seed1.8, Seed2.0, Qwen3.8), 12 papers, 3 frameworks. Citations: 79 on Semantic Scholar, 82 on OpenAlex."}
