@@ -4,9 +4,9 @@
 // Each model card lists the VLMBias scores exactly as printed in that card's own table;
 // the same model can differ across cards because each lab runs its own evaluation.
 window.VLMBIAS_ADOPTION = {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "citations": {
-    "semantic_scholar": 86,
+    "semantic_scholar": 94,
     "openalex": 137,
     "google_scholar": 129,
     "semantic_scholar_url": "https://www.semanticscholar.org/arxiv/2505.23941",
@@ -14,6 +14,8 @@ window.VLMBIAS_ADOPTION = {
     "google_scholar_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5001679626332182405,13904286614711441591,17830295177230141028"
   },
   "log": [
+    {"date": "2026-12-08", "text": "Added papers: Looking Is Not Grounding."},
+    {"date": "2026-12-08", "text": "Citations: Semantic Scholar 86 → 94."},
     {"date": "2026-12-04", "text": "Citations: OpenAlex 132 → 137."},
     {"date": "2026-12-03", "text": "Citations: OpenAlex 128 → 132."},
     {"date": "2026-12-01", "text": "Citations: OpenAlex 126 → 128."},
@@ -101,6 +103,7 @@ window.VLMBIAS_ADOPTION = {
     }
   ],
   "papers": [
+    {"title": "Looking Is Not Grounding: Better-Localized Attention Does Not Ensure Grounded VLM Behavior", "url": "https://arxiv.org/abs/2612.03353", "date": "2026-12-02", "venue": "arXiv"},
     {"title": "ResVision: Spectrum-Matched Resizing and Context-Preserving Inspection for Visual Reasoning", "url": "https://arxiv.org/abs/2611.26318", "date": "2026-11-19", "venue": "arXiv"},
     {"title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization", "url": "https://arxiv.org/abs/2611.24578", "date": "2026-11-18", "venue": "arXiv"},
     {"title": "ProQuant: Progressive Quantization-aware Training for Edge MLLMs", "url": "https://arxiv.org/abs/2611.08216", "date": "2026-11-05", "venue": "NeurIPS 2026"},
