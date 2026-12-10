@@ -4,16 +4,18 @@
 // Each model card lists the VLMBias scores exactly as printed in that card's own table;
 // the same model can differ across cards because each lab runs its own evaluation.
 window.VLMBIAS_ADOPTION = {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "citations": {
-    "semantic_scholar": 94,
-    "openalex": 139,
+    "semantic_scholar": 97,
+    "openalex": 141,
     "google_scholar": 129,
     "semantic_scholar_url": "https://www.semanticscholar.org/arxiv/2505.23941",
     "openalex_url": "https://openalex.org/W4414855608",
     "google_scholar_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5001679626332182405,13904286614711441591,17830295177230141028"
   },
   "log": [
+    {"date": "2026-12-10", "text": "Added papers: Bigger Is Not Better."},
+    {"date": "2026-12-10", "text": "Citations: Semantic Scholar 94 → 97, OpenAlex 139 → 141."},
     {"date": "2026-12-09", "text": "Citations: OpenAlex 137 → 139."},
     {"date": "2026-12-08", "text": "Added papers: Looking Is Not Grounding."},
     {"date": "2026-12-08", "text": "Citations: Semantic Scholar 86 → 94."},
@@ -104,6 +106,7 @@ window.VLMBIAS_ADOPTION = {
     }
   ],
   "papers": [
+    {"title": "Bigger Is Not Better: Inverse Scaling and Arbitration Failure in Counterfactual Visual Grounding", "url": "https://arxiv.org/abs/2612.12852", "date": "2026-12-08", "venue": "arXiv"},
     {"title": "Looking Is Not Grounding: Better-Localized Attention Does Not Ensure Grounded VLM Behavior", "url": "https://arxiv.org/abs/2612.03353", "date": "2026-12-02", "venue": "arXiv"},
     {"title": "ResVision: Spectrum-Matched Resizing and Context-Preserving Inspection for Visual Reasoning", "url": "https://arxiv.org/abs/2611.26318", "date": "2026-11-19", "venue": "arXiv"},
     {"title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization", "url": "https://arxiv.org/abs/2611.24578", "date": "2026-11-18", "venue": "arXiv"},
