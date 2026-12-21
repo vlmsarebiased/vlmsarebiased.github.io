@@ -6,7 +6,7 @@
 window.VLMBIAS_ADOPTION = {
   "updated": "2026-12-21",
   "citations": {
-    "semantic_scholar": 98,
+    "semantic_scholar": 100,
     "openalex": 141,
     "google_scholar": 129,
     "semantic_scholar_url": "https://www.semanticscholar.org/arxiv/2505.23941",
@@ -14,6 +14,7 @@ window.VLMBIAS_ADOPTION = {
     "google_scholar_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5001679626332182405,13904286614711441591,17830295177230141028"
   },
   "log": [
+    {"date": "2026-12-21", "text": "Citations: Semantic Scholar 98 → 100."},
     {"date": "2026-12-21", "text": "Citations: OpenAlex 139 → 141."},
     {"date": "2026-12-16", "text": "Citations: Semantic Scholar 97 → 98, OpenAlex 138 → 139."},
     {"date": "2026-12-13", "text": "Citations: OpenAlex 137 → 138."},
