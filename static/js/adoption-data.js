@@ -4,16 +4,18 @@
 // Each model card lists the VLMBias scores exactly as printed in that card's own table;
 // the same model can differ across cards because each lab runs its own evaluation.
 window.VLMBIAS_ADOPTION = {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "citations": {
-    "semantic_scholar": 98,
-    "openalex": 141,
+    "semantic_scholar": 100,
+    "openalex": 142,
     "google_scholar": 129,
     "semantic_scholar_url": "https://www.semanticscholar.org/arxiv/2505.23941",
     "openalex_url": "https://openalex.org/W4414855608",
     "google_scholar_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5001679626332182405,13904286614711441591,17830295177230141028"
   },
   "log": [
+    {"date": "2026-12-22", "text": "Added papers: Envision, Attend, Then Respond."},
+    {"date": "2026-12-22", "text": "Citations: Semantic Scholar 98 → 100, OpenAlex 141 → 142."},
     {"date": "2026-12-21", "text": "Citations: OpenAlex 139 → 141."},
     {"date": "2026-12-16", "text": "Citations: Semantic Scholar 97 → 98, OpenAlex 138 → 139."},
     {"date": "2026-12-13", "text": "Citations: OpenAlex 137 → 138."},
@@ -110,6 +112,7 @@ window.VLMBIAS_ADOPTION = {
     }
   ],
   "papers": [
+    {"title": "Envision, Attend, Then Respond: Counterfactual Hallucination Mitigation in Large Vision-Language Models", "url": "https://www.semanticscholar.org/paper/0eb909439883b9e06e8a7eaa69e000d19d22a646", "date": "2026-06-01", "venue": "Computer Vision and Pattern Recognition"},
     {"title": "Bigger Is Not Better: Inverse Scaling and Arbitration Failure in Counterfactual Visual Grounding", "url": "https://arxiv.org/abs/2612.12852", "date": "2026-12-08", "venue": "arXiv"},
     {"title": "Looking Is Not Grounding: Better-Localized Attention Does Not Ensure Grounded VLM Behavior", "url": "https://arxiv.org/abs/2612.03353", "date": "2026-12-02", "venue": "arXiv"},
     {"title": "ResVision: Spectrum-Matched Resizing and Context-Preserving Inspection for Visual Reasoning", "url": "https://arxiv.org/abs/2611.26318", "date": "2026-11-19", "venue": "arXiv"},
