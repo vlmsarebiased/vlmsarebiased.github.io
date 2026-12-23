@@ -4,16 +4,17 @@
 // Each model card lists the VLMBias scores exactly as printed in that card's own table;
 // the same model can differ across cards because each lab runs its own evaluation.
 window.VLMBIAS_ADOPTION = {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "citations": {
     "semantic_scholar": 100,
-    "openalex": 142,
+    "openalex": 145,
     "google_scholar": 129,
     "semantic_scholar_url": "https://www.semanticscholar.org/arxiv/2505.23941",
     "openalex_url": "https://openalex.org/W4414855608",
     "google_scholar_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5001679626332182405,13904286614711441591,17830295177230141028"
   },
   "log": [
+    {"date": "2026-12-23", "text": "Citations: OpenAlex 142 → 145."},
     {"date": "2026-12-22", "text": "Added papers: Envision, Attend, Then Respond."},
     {"date": "2026-12-22", "text": "Citations: Semantic Scholar 98 → 100, OpenAlex 141 → 142."},
     {"date": "2026-12-21", "text": "Citations: OpenAlex 139 → 141."},
