@@ -4,9 +4,9 @@
 // Each model card lists the VLMBias scores exactly as printed in that card's own table;
 // the same model can differ across cards because each lab runs its own evaluation.
 window.VLMBIAS_ADOPTION = {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "citations": {
-    "semantic_scholar": 100,
+    "semantic_scholar": 105,
     "openalex": 148,
     "google_scholar": 129,
     "semantic_scholar_url": "https://www.semanticscholar.org/arxiv/2505.23941",
@@ -14,6 +14,8 @@ window.VLMBIAS_ADOPTION = {
     "google_scholar_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5001679626332182405,13904286614711441591,17830295177230141028"
   },
   "log": [
+    {"date": "2026-12-26", "text": "Added papers: Mitigating Memorized Prior via Knowledge Retrieval Suppression in Vision-Language Models."},
+    {"date": "2026-12-26", "text": "Citations: Semantic Scholar 100 → 105."},
     {"date": "2026-12-25", "text": "Citations: OpenAlex 146 → 148."},
     {"date": "2026-12-24", "text": "Citations: OpenAlex 145 → 146."},
     {"date": "2026-12-23", "text": "Citations: OpenAlex 142 → 145."},
@@ -115,6 +117,7 @@ window.VLMBIAS_ADOPTION = {
     }
   ],
   "papers": [
+    {"title": "Mitigating Memorized Prior via Knowledge Retrieval Suppression in Vision-Language Models", "url": "https://arxiv.org/abs/2612.36063", "date": "2026-12-22", "venue": "arXiv"},
     {"title": "Envision, Attend, Then Respond: Counterfactual Hallucination Mitigation in Large Vision-Language Models", "url": "https://www.semanticscholar.org/paper/0eb909439883b9e06e8a7eaa69e000d19d22a646", "date": "2026-06-01", "venue": "Computer Vision and Pattern Recognition"},
     {"title": "Bigger Is Not Better: Inverse Scaling and Arbitration Failure in Counterfactual Visual Grounding", "url": "https://arxiv.org/abs/2612.12852", "date": "2026-12-08", "venue": "arXiv"},
     {"title": "Looking Is Not Grounding: Better-Localized Attention Does Not Ensure Grounded VLM Behavior", "url": "https://arxiv.org/abs/2612.03353", "date": "2026-12-02", "venue": "arXiv"},
