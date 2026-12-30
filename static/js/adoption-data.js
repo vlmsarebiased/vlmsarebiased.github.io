@@ -4,16 +4,17 @@
 // Each model card lists the VLMBias scores exactly as printed in that card's own table;
 // the same model can differ across cards because each lab runs its own evaluation.
 window.VLMBIAS_ADOPTION = {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "citations": {
     "semantic_scholar": 105,
-    "openalex": 148,
+    "openalex": 150,
     "google_scholar": 129,
     "semantic_scholar_url": "https://www.semanticscholar.org/arxiv/2505.23941",
     "openalex_url": "https://openalex.org/W4414855608",
     "google_scholar_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5001679626332182405,13904286614711441591,17830295177230141028"
   },
   "log": [
+    {"date": "2026-12-30", "text": "Citations: OpenAlex 148 → 150."},
     {"date": "2026-12-26", "text": "Added papers: Mitigating Memorized Prior via Knowledge Retrieval Suppression in Vision-Language Models."},
     {"date": "2026-12-26", "text": "Citations: Semantic Scholar 100 → 105."},
     {"date": "2026-12-25", "text": "Citations: OpenAlex 146 → 148."},
