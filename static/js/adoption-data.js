@@ -4,7 +4,7 @@
 // Each model card lists the VLMBias scores exactly as printed in that card's own table;
 // the same model can differ across cards because each lab runs its own evaluation.
 window.VLMBIAS_ADOPTION = {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "citations": {
     "semantic_scholar": 105,
     "openalex": 150,
